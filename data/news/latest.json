@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-28T19:59:31.613Z",
+  "updatedAt": "2026-11-29T07:33:11.810Z",
   "items": [],
   "errors": [
-    "GDELT: HTTP 429"
+    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
   ]
 }
