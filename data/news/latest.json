@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-01T01:58:34.208Z",
+  "updatedAt": "2026-12-01T16:10:08.917Z",
   "items": [
+    {
+      "title": "Hawaii imports fuel to supplement its lone oil refinery",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+      "source": "EIA",
+      "recordedAt": "2026-12-01T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    },
     {
       "title": "Petroleum Supply Monthly",
       "url": "https://www.eia.gov/petroleum/supply/monthly/",
@@ -11,6 +19,6 @@
     }
   ],
   "errors": [
-    "GDELT: HTTP 429"
+    "GDELT: fetch failed"
   ]
 }
