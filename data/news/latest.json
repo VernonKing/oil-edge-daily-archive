@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T10:48:51.064Z",
+  "updatedAt": "2026-12-02T21:38:32.081Z",
   "items": [
     {
       "title": "Hawaii imports fuel to supplement its lone oil refinery",
@@ -27,6 +27,6 @@
     }
   ],
   "errors": [
-    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
+    "GDELT: fetch failed"
   ]
 }
