@@ -8,6 +8,13 @@
       "errors": [
         "GDELT: fetch failed"
       ]
+    },
+    {
+      "checkedAt": "2026-12-03T15:02:33.307Z",
+      "newItems": 3,
+      "errors": [
+        "GDELT: fetch failed"
+      ]
     }
   ]
 }
