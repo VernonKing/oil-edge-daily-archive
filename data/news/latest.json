@@ -1,16 +1,7 @@
 {
-  "updatedAt": "2026-12-05T07:54:07.425Z",
-  "items": [
-    {
-      "title": "Hawaii imports fuel to supplement its lone oil refinery",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
-      "source": "EIA",
-      "recordedAt": "2026-12-01T14:00:00.000Z",
-      "timeBasis": "EIA 发布",
-      "kind": "news-lead"
-    }
-  ],
+  "updatedAt": "2026-12-05T20:27:20.868Z",
+  "items": [],
   "errors": [
-    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
+    "GDELT: HTTP 429"
   ]
 }
