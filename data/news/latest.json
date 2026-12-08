@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:57:49.036Z",
+  "updatedAt": "2026-12-08T10:58:12.009Z",
   "items": [
     {
       "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
@@ -11,6 +11,6 @@
     }
   ],
   "errors": [
-    "GDELT: HTTP 429"
+    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:57:49.036Z",
+  "updatedAt": "2026-12-08T10:58:12.009Z",
   "observations": [
     {
       "metric": "globalOilStockChange",
@@ -8613,6 +8613,18 @@
       "sourceUrl": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
       "sourceName": "Shanghai Shipping Exchange",
       "rawValue": 197.4,
+      "rawUnit": "USD/t"
+    },
+    {
+      "metric": "freightChina",
+      "date": "2026-12-08",
+      "value": 27.11,
+      "unit": "USD/bbl",
+      "basis": "CT1 Ras Tanura–Ningbo VLCC 270kt; USD/t ÷ approximate 7.33 bbl/t; excludes insurance",
+      "quality": "proxy",
+      "sourceUrl": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
+      "sourceName": "Shanghai Shipping Exchange",
+      "rawValue": 198.69,
       "rawUnit": "USD/t"
     }
   ]
