@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-07T08:21:19.095Z",
-  "items": [],
+  "updatedAt": "2026-12-08T01:57:49.036Z",
+  "items": [
+    {
+      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+      "source": "EIA",
+      "recordedAt": "2026-12-07T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    }
+  ],
   "errors": [
     "GDELT: HTTP 429"
   ]
