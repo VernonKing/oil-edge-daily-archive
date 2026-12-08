@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-08T10:58:12.009Z",
+  "updatedAt": "2026-12-08T23:31:24.062Z",
   "items": [
     {
-      "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
       "source": "EIA",
-      "recordedAt": "2026-12-07T14:00:00.000Z",
+      "recordedAt": "2026-12-08T14:00:00.000Z",
       "timeBasis": "EIA 发布",
       "kind": "news-lead"
     }
   ],
   "errors": [
-    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
+    "GDELT: fetch failed"
   ]
 }
