@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-10",
+  "items": [],
+  "checks": [
+    {
+      "checkedAt": "2026-12-10T02:58:37.894Z",
+      "newItems": 3,
+      "errors": [
+        "GDELT: HTTP 429"
+      ]
+    }
+  ]
+}

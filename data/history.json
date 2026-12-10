@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:31:32.557Z",
+  "updatedAt": "2026-12-10T02:58:37.894Z",
   "observations": [
     {
       "metric": "globalOilStockChange",
@@ -8652,6 +8652,16 @@
       "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
       "sourceUrl": "https://portwatch.imf.org/",
       "sourceName": "IMF PortWatch"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-12-04",
+      "value": 424.555,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
     },
     {
       "metric": "hormuzTankers",

@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-09T11:31:32.557Z",
+  "updatedAt": "2026-12-10T02:58:37.894Z",
   "items": [
+    {
+      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
+      "source": "EIA",
+      "recordedAt": "2026-12-09T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    },
     {
       "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
       "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
@@ -8,9 +16,17 @@
       "recordedAt": "2026-12-08T14:00:00.000Z",
       "timeBasis": "EIA 发布",
       "kind": "news-lead"
+    },
+    {
+      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
+      "source": "EIA",
+      "recordedAt": "2026-12-08T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
     }
   ],
   "errors": [
-    "GDELT: fetch failed"
+    "GDELT: HTTP 429"
   ]
 }
