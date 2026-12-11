@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T05:50:33.916Z",
+  "updatedAt": "2026-12-11T15:13:36.563Z",
   "items": [
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -27,6 +27,6 @@
     }
   ],
   "errors": [
-    "GDELT: fetch failed"
+    "GDELT: HTTP 429"
   ]
 }
