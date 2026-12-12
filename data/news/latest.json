@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:51:31.305Z",
+  "updatedAt": "2026-12-12T14:51:28.936Z",
   "items": [
     {
       "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
@@ -8,25 +8,9 @@
       "recordedAt": "2026-12-09T14:00:00.000Z",
       "timeBasis": "EIA 发布",
       "kind": "news-lead"
-    },
-    {
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
-      "source": "EIA",
-      "recordedAt": "2026-12-08T14:00:00.000Z",
-      "timeBasis": "EIA 发布",
-      "kind": "news-lead"
-    },
-    {
-      "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68604",
-      "source": "EIA",
-      "recordedAt": "2026-12-08T14:00:00.000Z",
-      "timeBasis": "EIA 发布",
-      "kind": "news-lead"
     }
   ],
   "errors": [
-    "GDELT: HTTP 429"
+    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
   ]
 }
