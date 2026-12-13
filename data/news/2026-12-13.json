@@ -8,6 +8,13 @@
       "errors": [
         "GDELT: HTTP 429"
       ]
+    },
+    {
+      "checkedAt": "2026-12-13T13:31:24.808Z",
+      "newItems": 1,
+      "errors": [
+        "GDELT: fetch failed"
+      ]
     }
   ]
 }
