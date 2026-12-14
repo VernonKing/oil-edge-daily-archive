@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-14",
+  "items": [],
+  "checks": [
+    {
+      "checkedAt": "2026-12-14T03:45:42.564Z",
+      "newItems": 0,
+      "errors": [
+        "GDELT: fetch failed"
+      ]
+    }
+  ]
+}

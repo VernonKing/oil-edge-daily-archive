@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-13T13:31:24.808Z",
-  "items": [
-    {
-      "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68605",
-      "source": "EIA",
-      "recordedAt": "2026-12-09T14:00:00.000Z",
-      "timeBasis": "EIA 发布",
-      "kind": "news-lead"
-    }
-  ],
+  "updatedAt": "2026-12-14T03:45:42.564Z",
+  "items": [],
   "errors": [
     "GDELT: fetch failed"
   ]
