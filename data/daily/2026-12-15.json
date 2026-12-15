@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-15",
+  "fetchedAt": "2026-12-15T10:03:35.059Z",
+  "observations": [
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-01-02",
+      "value": 419.056,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-01-09",
+      "value": 422.447,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-01-16",
+      "value": 426.049,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-01-23",
+      "value": 423.754,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-01-30",
+      "value": 420.299,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-02-06",
+      "value": 428.829,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-02-13",
+      "value": 419.815,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-02-20",
+      "value": 435.804,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-02-27",
+      "value": 439.279,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-03-06",
+      "value": 443.103,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-03-13",
+      "value": 449.259,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-03-20",
+      "value": 456.185,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-03-27",
+      "value": 461.636,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-04-03",
+      "value": 464.717,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-04-10",
+      "value": 463.804,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-04-17",
+      "value": 465.729,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-04-24",
+      "value": 459.495,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-05-01",
+      "value": 457.182,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-05-08",
+      "value": 452.876,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-05-15",
+      "value": 445.013,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-05-22",
+      "value": 441.686,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-05-29",
+      "value": 433.712,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-06-05",
+      "value": 426.485,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-06-12",
+      "value": 418.222,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-06-19",
+      "value": 412.134,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-06-26",
+      "value": 408.359,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-07-03",
+      "value": 411.357,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-07-10",
+      "value": 409.665,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-07-17",
+      "value": 411.675,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-07-24",
+      "value": 404.508,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-07-31",
+      "value": 406.987,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-08-07",
+      "value": 424.41,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-08-14",
+      "value": 428.815,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-08-21",
+      "value": 428.91,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-08-28",
+      "value": 424.46,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-09-04",
+      "value": 424.069,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-09-11",
+      "value": 423.429,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-09-18",
+      "value": 426.398,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-09-25",
+      "value": 427.32,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-10-02",
+      "value": 424.134,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-10-09",
+      "value": 415.577,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-10-16",
+      "value": 412.517,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-10-23",
+      "value": 410.625,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-10-30",
+      "value": 409.76,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-11-06",
+      "value": 414.417,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-11-13",
+      "value": 417.797,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-11-20",
+      "value": 418.906,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-11-27",
+      "value": 422.194,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "usCrudeStocks",
+      "date": "2026-12-04",
+      "value": 424.555,
+      "unit": "million bbl",
+      "quality": "proxy",
+      "basis": "EIA U.S. commercial crude oil stocks, excluding SPR; weekly level; U.S. proxy, not global crude or total oil stocks",
+      "sourceUrl": "https://www.eia.gov/dnav/pet/pet_stoc_wstk_dcu_nus_w.htm",
+      "sourceName": "EIA WCESTUS1"
+    },
+    {
+      "metric": "freightChina",
+      "date": "2026-12-15",
+      "value": 22.02,
+      "unit": "USD/bbl",
+      "basis": "CT1 Ras Tanura–Ningbo VLCC 270kt; USD/t ÷ approximate 7.33 bbl/t; excludes insurance",
+      "quality": "proxy",
+      "sourceUrl": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
+      "sourceName": "Shanghai Shipping Exchange",
+      "rawValue": 161.4,
+      "rawUnit": "USD/t"
+    }
+  ],
+  "errors": [
+    {
+      "source": "ESPO",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "ESPO FOB",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "AG-China freight alternative",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "Kozmino-China freight",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "ICE Brent futures reference",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "NYMEX WTI futures reference",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "Asia margin",
+      "message": "No basis-matched value found"
+    },
+    {
+      "source": "IEA 2026-12",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-11",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-10",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-09",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-08",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-07",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-06",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-05",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-04",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-03",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-02",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2026-01",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IEA 2025-12",
+      "message": "HTTP 403"
+    },
+    {
+      "source": "IMF PortWatch Hormuz tanker transits",
+      "message": "No valid dated observations"
+    }
+  ]
+}
