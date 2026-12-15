@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T10:03:35.059Z",
+  "updatedAt": "2026-12-15T19:35:32.846Z",
   "observations": [
     {
       "metric": "globalOilStockChange",
@@ -8696,6 +8696,16 @@
       "rawUnit": "USD/t"
     },
     {
+      "metric": "hormuzTankers",
+      "date": "2026-12-07",
+      "value": 5,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
+    },
+    {
       "metric": "freightChina",
       "date": "2026-12-08",
       "value": 27.11,
@@ -8706,6 +8716,16 @@
       "sourceName": "Shanghai Shipping Exchange",
       "rawValue": 198.69,
       "rawUnit": "USD/t"
+    },
+    {
+      "metric": "hormuzTankers",
+      "date": "2026-12-08",
+      "value": 0,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
     },
     {
       "metric": "freightChina",
@@ -8720,6 +8740,16 @@
       "rawUnit": "USD/t"
     },
     {
+      "metric": "hormuzTankers",
+      "date": "2026-12-09",
+      "value": 6,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
+    },
+    {
       "metric": "freightChina",
       "date": "2026-12-10",
       "value": 26.87,
@@ -8732,6 +8762,16 @@
       "rawUnit": "USD/t"
     },
     {
+      "metric": "hormuzTankers",
+      "date": "2026-12-10",
+      "value": 0,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
+    },
+    {
       "metric": "freightChina",
       "date": "2026-12-11",
       "value": 26.77,
@@ -8742,6 +8782,36 @@
       "sourceName": "Shanghai Shipping Exchange",
       "rawValue": 196.2,
       "rawUnit": "USD/t"
+    },
+    {
+      "metric": "hormuzTankers",
+      "date": "2026-12-11",
+      "value": 0,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
+    },
+    {
+      "metric": "hormuzTankers",
+      "date": "2026-12-12",
+      "value": 1,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
+    },
+    {
+      "metric": "hormuzTankers",
+      "date": "2026-12-13",
+      "value": 0,
+      "unit": "ships/day",
+      "quality": "proxy",
+      "basis": "IMF PortWatch AIS tanker transits at Hormuz; vessel count, not oil flow or cargo volume",
+      "sourceUrl": "https://portwatch.imf.org/",
+      "sourceName": "IMF PortWatch"
     },
     {
       "metric": "freightChina",
