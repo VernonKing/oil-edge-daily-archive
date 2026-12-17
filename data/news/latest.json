@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-17T05:57:30.606Z",
-  "items": [],
+  "updatedAt": "2026-12-17T17:54:40.468Z",
+  "items": [
+    {
+      "title": "Global seaborne diesel exports recovered in October",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
+      "source": "EIA",
+      "recordedAt": "2026-12-17T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    }
+  ],
   "errors": [
-    "GDELT: Unexpected token 'T', \"The specif\"... is not valid JSON"
+    "GDELT: HTTP 429"
   ]
 }
