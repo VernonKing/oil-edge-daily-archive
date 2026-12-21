@@ -1,15 +1,6 @@
 {
-  "updatedAt": "2026-12-21T05:46:08.101Z",
-  "items": [
-    {
-      "title": "Global seaborne diesel exports recovered in October",
-      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-      "source": "EIA",
-      "recordedAt": "2026-12-17T14:00:00.000Z",
-      "timeBasis": "EIA 发布",
-      "kind": "news-lead"
-    }
-  ],
+  "updatedAt": "2026-12-21T21:02:39.680Z",
+  "items": [],
   "errors": [
     "GDELT: HTTP 429"
   ]
