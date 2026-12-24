@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-24T06:13:03.250Z",
+  "updatedAt": "2026-12-24T18:43:02.721Z",
   "items": [],
   "errors": [
-    "GDELT: fetch failed"
+    "GDELT: HTTP 429"
   ]
 }
