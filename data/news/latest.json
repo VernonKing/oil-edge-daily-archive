@@ -1,7 +1,16 @@
 {
-  "updatedAt": "2026-12-30T06:36:56.170Z",
-  "items": [],
+  "updatedAt": "2026-12-30T19:29:21.527Z",
+  "items": [
+    {
+      "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
+      "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
+      "source": "EIA",
+      "recordedAt": "2026-12-30T14:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    }
+  ],
   "errors": [
-    "GDELT: fetch failed"
+    "GDELT: HTTP 429"
   ]
 }
