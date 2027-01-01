@@ -1,9 +1,17 @@
 {
-  "updatedAt": "2026-12-31T19:49:00.103Z",
+  "updatedAt": "2027-01-01T07:00:54.526Z",
   "items": [
     {
       "title": "U.S. Crude Oil and Natural Gas Proved Reserves, Year-End 2025",
       "url": "https://www.eia.gov/naturalgas/crudeoilreserves/",
+      "source": "EIA",
+      "recordedAt": "2026-12-31T05:00:00.000Z",
+      "timeBasis": "EIA 发布",
+      "kind": "news-lead"
+    },
+    {
+      "title": "Petroleum Supply Monthly",
+      "url": "https://www.eia.gov/petroleum/supply/monthly/",
       "source": "EIA",
       "recordedAt": "2026-12-31T05:00:00.000Z",
       "timeBasis": "EIA 发布",
